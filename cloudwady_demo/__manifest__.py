@@ -1,7 +1,7 @@
 {
     "name": "CloudWady Demo",
     "summary": "A Customer since date on contacts, deployed from Git with CloudWady",
-    "version": "19.0.1.2.0",
+    "version": "19.0.1.2.1",
     "category": "Hidden",
     "license": "LGPL-3",
     "author": "CloudWady",
